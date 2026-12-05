@@ -278,6 +278,225 @@ svg .rt2{font-size:11px}
 .damt .v{font-family:var(--f-mono);font-weight:600;font-size:17px}
 .damt small{color:var(--muted);font-size:12px}
 .dact{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+/* ---------- v31: Dark Liquid Glass (same look and patterns as INEC Power Log and Home Expense Log) ---------- */
+:root:root:root:root{color-scheme:dark;--bg:#070b14;--ink:#f8fafc;--muted:#94a3b8;--line:rgba(255,255,255,.12);--accent:#38bdf8;--accent-ink:#04141c;--accent-soft:rgba(56,189,248,.16);--good:#34d399;--good-soft:rgba(52,211,153,.16);--amber:#fbbf24;--amber-soft:rgba(251,191,36,.16);--bad:#fb7185;--bad-soft:rgba(251,113,133,.16);--surface:rgba(17,24,39,.56);--surface2:rgba(2,6,14,.5);--f-body:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Segoe UI',system-ui,sans-serif;--f-display:-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI',system-ui,sans-serif}
+:root:root:root:root body{background:#070b14;color:#f8fafc;font-variant-numeric:tabular-nums;position:relative;min-height:100vh;-webkit-font-smoothing:antialiased}
+:root:root:root:root body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(620px 460px at 4% 0%,rgba(52,211,153,.26),transparent 70%),radial-gradient(640px 480px at 98% 6%,rgba(56,189,248,.3),transparent 70%),radial-gradient(560px 460px at 92% 96%,rgba(167,139,250,.2),transparent 70%),radial-gradient(520px 420px at 8% 92%,rgba(52,211,153,.14),transparent 70%),linear-gradient(180deg,#0a1020,#070b14)}
+:root:root:root:root .wrap{max-width:1120px}
+:root:root:root:root .card,:root:root:root:root .acct,:root:root:root:root .banner,:root:root:root:root .modal .box{backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);background:rgba(17,24,39,.56);border:1px solid rgba(255,255,255,.12);border-top-color:rgba(255,255,255,.2);border-radius:22px;box-shadow:0 18px 48px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.22)}
+:root:root:root:root .card,:root:root:root:root .acct{position:relative}
+:root:root:root:root .banner{background:linear-gradient(150deg,rgba(251,191,36,.16),rgba(17,24,39,.56));border-color:rgba(251,191,36,.4)}
+:root:root:root:root .banner.bad{background:linear-gradient(150deg,rgba(251,113,133,.16),rgba(17,24,39,.56));border-color:rgba(251,113,133,.45)}
+:root:root:root:root .modal{background:rgba(2,6,14,.64);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+:root:root:root:root .modal .box{background:rgba(15,23,42,.92)}
+:root:root:root:root .card h2,:root:root:root:root .acct h3{font-weight:700;letter-spacing:-.01em}
+:root:root:root:root .brand h1{font-weight:700;letter-spacing:-.025em}
+:root:root:root:root .tabs,:root:root:root:root .seg{background:rgba(2,6,14,.55);border:1px solid rgba(255,255,255,.08);border-radius:9999px;padding:4px;gap:2px;box-shadow:inset 0 2px 8px rgba(0,0,0,.55),0 1px 0 rgba(255,255,255,.07)}
+:root:root:root:root .tabs button,:root:root:root:root .seg button{border-radius:9999px;border:1px solid transparent;color:#94a3b8;font-weight:600}
+:root:root:root:root .tabs button[aria-pressed=true],:root:root:root:root .seg button[aria-pressed=true]{background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.09));color:#fff;border-color:rgba(255,255,255,.22);box-shadow:0 4px 14px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.42)}
+:root:root:root:root .btn{border-radius:9999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#f8fafc;box-shadow:0 4px 14px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.2)}
+:root:root:root:root .btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.24)}
+:root:root:root:root .btn.pri{background:linear-gradient(135deg,#34d399,#38bdf8);border-color:rgba(255,255,255,.4);color:#04141c;font-weight:700;box-shadow:0 8px 22px rgba(56,189,248,.28),0 0 18px rgba(52,211,153,.18),inset 0 1px 0 rgba(255,255,255,.6)}
+:root:root:root:root .btn.pri:hover{filter:brightness(1.06)}
+:root:root:root:root .btn.warn{background:rgba(251,113,133,.12);border-color:rgba(251,113,133,.45);color:#fda4af}
+:root:root:root:root .btn:disabled{opacity:.5}
+:root:root:root:root .pillbtn{border-color:rgba(56,189,248,.5);color:#7dd3fc;background:rgba(56,189,248,.08);white-space:nowrap;flex:0 0 auto}
+:root:root:root:root input[type=number],:root:root:root:root input[type=date],:root:root:root:root input[type=text],:root:root:root:root input[type=password],:root:root:root:root select,:root:root:root:root textarea.code{background-color:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;color:#f8fafc;font-variant-numeric:tabular-nums;box-shadow:inset 0 2px 8px rgba(0,0,0,.35)}
+:root:root:root:root input:focus,:root:root:root:root select:focus,:root:root:root:root textarea:focus{background-color:rgba(255,255,255,.08);border-color:rgba(56,189,248,.75);box-shadow:inset 0 0 12px rgba(56,189,248,.15),0 0 0 3px rgba(56,189,248,.18)}
+:root:root:root:root select option{background:#0f172a;color:#f8fafc}
+:root:root:root:root select{background-image:linear-gradient(45deg,transparent 50%,#94a3b8 50%),linear-gradient(135deg,#94a3b8 50%,transparent 50%)}
+:root:root:root:root :focus-visible{outline-color:#38bdf8}
+:root:root:root:root .chip{border-radius:9999px;background:rgba(148,163,184,.14)}
+:root:root:root:root .chip.good{background:var(--good-soft);color:var(--good)}
+:root:root:root:root .chip.amber{background:var(--amber-soft);color:var(--amber)}
+:root:root:root:root .chip.bad{background:var(--bad-soft);color:var(--bad)}
+:root:root:root:root .chip.acc{background:var(--accent-soft);color:#7dd3fc}
+:root:root:root:root #toast{background:rgba(15,23,42,.94);color:#f8fafc;border:1px solid rgba(255,255,255,.18);border-radius:9999px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+:root:root:root:root #toast.warn{background:rgba(58,40,10,.94);border-color:rgba(251,191,36,.5)}
+:root:root:root:root .linkbtn{color:#38bdf8}
+:root:root:root:root .empty{color:#94a3b8}
+/* inner tiles */
+:root:root:root:root .fact,:root:root:root:root .dm,:root:root:root:root .dr,:root:root:root:root .srow,:root:root:root:root .xrow,:root:root:root:root .simfacts>div,:root:root:root:root .simsteps li,:root:root:root:root .totalbar{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+:root:root:root:root .xrow:hover,:root:root:root:root .dm:hover{background:rgba(255,255,255,.07);border-color:rgba(56,189,248,.4)}
+:root:root:root:root .srow.done,:root:root:root:root .dm.done{background:rgba(52,211,153,.08);border-color:rgba(52,211,153,.35)}
+:root:root:root:root .srow.over,:root:root:root:root .dm.over,:root:root:root:root .dr.over{border-color:rgba(251,113,133,.6)}
+:root:root:root:root .srow.next{border-color:rgba(56,189,248,.55);box-shadow:inset 3px 0 0 #38bdf8}
+:root:root:root:root .dm.gate{border-style:dashed}
+:root:root:root:root .paybox>div{background:linear-gradient(160deg,rgba(56,189,248,.14),rgba(255,255,255,.03));border:1px solid rgba(56,189,248,.28);border-radius:16px}
+:root:root:root:root .scanbox{background:rgba(56,189,248,.08);border-color:rgba(56,189,248,.5);border-radius:16px}
+:root:root:root:root .simtile{border:1px solid rgba(56,189,248,.35);background:linear-gradient(180deg,rgba(56,189,248,.1),rgba(17,24,39,.56) 160px)}
+:root:root:root:root .simcut{background:rgba(255,255,255,.05);border-radius:16px}
+:root:root:root:root .simsteps .sn{background:linear-gradient(135deg,#34d399,#38bdf8);color:#04141c}
+:root:root:root:root .simsteps li.part{background:var(--amber-soft);border-color:rgba(251,191,36,.45)}
+:root:root:root:root .simsteps li.skip{background:var(--bad-soft);border-color:rgba(251,113,133,.5)}
+:root:root:root:root .simsteps li.skip .sn{background:#fb7185}
+:root:root:root:root .simsteps li.bor{background:var(--good-soft);border-color:transparent}
+:root:root:root:root .simv{border-radius:16px}
+:root:root:root:root .simnote{border-radius:14px}
+:root:root:root:root .track{background:rgba(2,6,14,.5);border-color:rgba(255,255,255,.08);box-shadow:inset 0 1px 3px rgba(0,0,0,.5)}
+:root:root:root:root .fill.g{background:linear-gradient(90deg,#34d399,#38bdf8)}
+:root:root:root:root .mark{background:#f8fafc}
+:root:root:root:root .ring .rb{stroke:rgba(255,255,255,.1)}
+:root:root:root:root .ring .rf{stroke:#34d399;filter:drop-shadow(0 0 5px rgba(52,211,153,.45))}
+:root:root:root:root .dbadge{background:rgba(56,189,248,.14);color:#7dd3fc;border:1px solid rgba(56,189,248,.3)}
+:root:root:root:root .dbadge.bad{background:var(--bad-soft);color:var(--bad);border-color:rgba(251,113,133,.4)}
+:root:root:root:root .amtbtn{border-color:rgba(255,255,255,.2);border-radius:10px}
+:root:root:root:root .deck.stack::before,:root:root:root:root .deck.stack::after{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1)}
+:root:root:root:root .deckdots .dot{background:rgba(255,255,255,.2)}
+:root:root:root:root .deckdots .dot.on{background:#38bdf8}
+:root:root:root:root .warnbtn{background:var(--amber-soft);border-radius:50%}
+:root:root:root:root td{border-top-color:rgba(255,255,255,.08)}
+/* icon stat tiles */
+:root:root:root:root .stats{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr}
+@media (min-width:900px){:root:root:root:root .stats{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}:root:root:root:root .stats .stat.wide{grid-column:auto}}
+:root:root:root:root .stat,:root:root:root:root .colh{position:relative;padding:12px 14px 14px;border-radius:18px;gap:3px;min-height:92px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);box-shadow:0 8px 22px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.12)}
+:root:root:root:root .stat .k{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:#94a3b8}
+:root:root:root:root .stat .v{font-weight:700;letter-spacing:-.01em}
+:root:root:root:root .stat[data-ic] .k,:root:root:root:root .colh[data-ic] b{padding-right:34px}
+:root:root:root:root .stat[data-ic]::before,:root:root:root:root .colh[data-ic]::before{content:'';position:absolute;left:14%;right:14%;bottom:-1px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--icl),transparent);box-shadow:0 0 12px var(--icl);pointer-events:none}
+:root:root:root:root .stat[data-ic]::after,:root:root:root:root .colh[data-ic]::after{content:'';position:absolute;top:10px;right:10px;width:28px;height:28px;border-radius:9px;border:1px solid var(--icl);background-color:var(--icb);background-repeat:no-repeat;background-position:center;background-size:16px;pointer-events:none}
+:root:root:root:root .stat[data-ic=money],:root:root:root:root .colh[data-ic=money]{--icb:rgba(56,189,248,.14);--icl:rgba(56,189,248,.45)}
+:root:root:root:root .stat[data-ic=money]::after,:root:root:root:root .colh[data-ic=money]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338bdf8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 20V4h5a4 4 0 010 8H8'/%3E%3Cpath d='M5 8h10M5 11.5h10'/%3E%3C/svg%3E")}
+:root:root:root:root .stat[data-ic=pie],:root:root:root:root .colh[data-ic=pie]{--icb:rgba(56,189,248,.14);--icl:rgba(56,189,248,.45)}
+:root:root:root:root .stat[data-ic=pie]::after,:root:root:root:root .colh[data-ic=pie]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338bdf8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21.21 15.89A10 10 0 118 2.83'/%3E%3Cpath d='M22 12A10 10 0 0012 2v10z'/%3E%3C/svg%3E")}
+:root:root:root:root .stat[data-ic=clock],:root:root:root:root .colh[data-ic=clock]{--icb:rgba(251,191,36,.14);--icl:rgba(251,191,36,.45)}
+:root:root:root:root .stat[data-ic=clock]::after,:root:root:root:root .colh[data-ic=clock]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fbbf24' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 6v6l4 2'/%3E%3C/svg%3E")}
+:root:root:root:root .stat[data-ic=check],:root:root:root:root .colh[data-ic=check]{--icb:rgba(52,211,153,.14);--icl:rgba(52,211,153,.45)}
+:root:root:root:root .stat[data-ic=check]::after,:root:root:root:root .colh[data-ic=check]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2334d399' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 11.08V12a10 10 0 11-5.93-9.14'/%3E%3Cpath d='M22 4L12 14.01l-3-3'/%3E%3C/svg%3E")}
+:root:root:root:root .stat[data-ic=repeat],:root:root:root:root .colh[data-ic=repeat]{--icb:rgba(167,139,250,.14);--icl:rgba(167,139,250,.45)}
+:root:root:root:root .stat[data-ic=repeat]::after,:root:root:root:root .colh[data-ic=repeat]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a78bfa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 1l4 4-4 4'/%3E%3Cpath d='M3 11V9a4 4 0 014-4h14'/%3E%3Cpath d='M7 23l-4-4 4-4'/%3E%3Cpath d='M21 13v2a4 4 0 01-4 4H3'/%3E%3C/svg%3E")}
+:root:root:root:root .stat[data-ic=calendar],:root:root:root:root .colh[data-ic=calendar]{--icb:rgba(167,139,250,.14);--icl:rgba(167,139,250,.45)}
+:root:root:root:root .stat[data-ic=calendar]::after,:root:root:root:root .colh[data-ic=calendar]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a78bfa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2'/%3E%3Cpath d='M16 2v4M8 2v4M3 10h18'/%3E%3C/svg%3E")}
+
+:root:root:root:root .colh{min-height:88px;justify-content:center}
+:root:root:root:root .colh b{font-size:13px}
+:root:root:root:root .colh .mono{font-size:20px;font-weight:700}
+:root:root:root:root .colh small{overflow-wrap:anywhere}
+/* header: title top left, key control + tip top right */
+:root:root:root:root .top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:nowrap;position:relative;z-index:45}
+:root:root:root:root .brand{min-width:0;flex:1 1 auto}
+:root:root:root:root .hdrr{position:relative;display:flex;align-items:center;gap:8px;flex:0 0 auto;margin-left:auto}
+:root:root:root:root .hdrr .tippop{top:48px;right:0;max-width:none;width:min(300px,calc(100vw - 32px))}
+:root:root:root:root .who{display:flex;flex-direction:row;align-items:center;gap:8px;min-height:36px;padding:0 14px;text-align:left;border-radius:9999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.18);white-space:nowrap}
+:root:root:root:root .who .lbl{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+:root:root:root:root .who .nm{font-family:var(--f-display);font-weight:700;font-size:15px}
+:root:root:root:root .tippop .syncnote{margin:0}
+/* card header + tip */
+:root:root:root:root .chead{display:flex;align-items:center;gap:8px;min-width:0}
+:root:root:root:root .chead h2{flex:1 1 auto;min-width:0}
+:root:root:root:root .lgd{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#94a3b8;white-space:nowrap;flex:0 0 auto}
+:root:root:root:root .lgd .mk{display:inline-block;width:2px;height:12px;background:#f8fafc;opacity:.7}
+:root:root:root:root .tipbtn{all:unset;box-sizing:border-box;width:36px;height:36px;flex:0 0 auto;border-radius:50%;cursor:pointer;background:rgba(251,191,36,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fbbf24' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z'/%3E%3C/svg%3E") center/20px no-repeat;border:1px solid rgba(251,191,36,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+:root:root:root:root .tipbtn[aria-expanded=true]{background-color:rgba(251,191,36,.25);box-shadow:0 0 14px rgba(251,191,36,.35)}
+:root:root:root:root .tipbtn:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}
+:root:root:root:root .tippop{display:none;position:absolute;z-index:20;top:60px;right:14px;max-width:min(360px,calc(100% - 28px));padding:12px 14px;border-radius:16px;background:rgba(15,23,42,.96);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid rgba(255,255,255,.18);box-shadow:0 18px 40px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.14);font-size:13px;line-height:1.45;color:#e2e8f0;font-weight:400;font-family:var(--f-body);letter-spacing:0;text-transform:none;white-space:normal;text-align:left}
+:root:root:root:root .tippop.show{display:block}
+:root:root:root:root .tippop b{color:#fbbf24}
+:root:root:root:root .card:has(.tippop.show),:root:root:root:root .acct:has(.tippop.show){z-index:40}
+/* total card */
+:root:root:root:root .totalbar{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:16px;border-radius:22px;background:rgba(17,24,39,.56);border:1px solid rgba(255,255,255,.12);border-top-color:rgba(255,255,255,.2);box-shadow:0 18px 48px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.22);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);position:relative}
+:root:root:root:root .totv{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+:root:root:root:root .totv b{font-size:30px;font-weight:700;letter-spacing:-.01em}
+:root:root:root:root .totv small{color:#94a3b8;font-size:12.5px;flex:1 1 160px}
+/* toggle switch on every tick */
+:root:root:root:root .tick,:root:root:root:root .chk{background:none;border:0;box-shadow:none;padding:0 4px;gap:8px;min-height:44px;color:#f8fafc}
+:root:root:root:root .chk{padding:8px 14px;border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgba(255,255,255,.04)}
+:root:root:root:root .tick input,:root:root:root:root .chk input{-webkit-appearance:none;appearance:none;position:relative;width:46px;height:28px;margin:0;flex:0 0 auto;border-radius:9999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 2px 6px rgba(0,0,0,.5);cursor:pointer}
+:root:root:root:root .tick input::before,:root:root:root:root .chk input::before{content:'';position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#f8fafc;box-shadow:0 2px 6px rgba(0,0,0,.5)}
+:root:root:root:root .tick input:checked,:root:root:root:root .chk input:checked{background:linear-gradient(135deg,#34d399,#14b8a6);border-color:rgba(255,255,255,.35);box-shadow:0 0 16px rgba(52,211,153,.4),inset 0 1px 0 rgba(255,255,255,.45)}
+:root:root:root:root .tick input:checked::before,:root:root:root:root .chk input:checked::before{transform:translateX(18px)}
+:root:root:root:root .tick input:disabled{opacity:.45;cursor:not-allowed}
+:root:root:root:root .tick input:focus-visible,:root:root:root:root .chk input:focus-visible{outline:2px solid #38bdf8;outline-offset:3px}
+:root:root:root:root .tick.locked{opacity:.5}
+@media (prefers-reduced-motion:no-preference){:root:root:root:root .tick input,:root:root:root:root .tick input::before,:root:root:root:root .chk input,:root:root:root:root .chk input::before{transition:background .18s,transform .18s,box-shadow .18s}}
+:root:root:root:root .dmact .tick{flex:0 0 auto;min-width:0}
+:root:root:root:root .dmact{flex-wrap:wrap}
+:root:root:root:root .dmact .btn{flex:1 1 70px}
+/* macOS disclosure rows */
+:root:root:root:root .cfold{padding:0;gap:0;grid-column:1/-1}
+:root:root:root:root .foldhead{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;height:52px;padding:0 14px;cursor:pointer;color:#f8fafc;flex-wrap:nowrap;overflow:hidden}
+:root:root:root:root .foldhead:focus-visible{outline:2px solid #38bdf8;outline-offset:-2px;border-radius:20px}
+:root:root:root:root .foldhead .chev{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);position:relative;box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+:root:root:root:root .foldhead .chev::after{content:"";position:absolute;left:8px;top:7px;width:6px;height:6px;border-right:2px solid #cbd5e1;border-bottom:2px solid #cbd5e1;transform:rotate(-45deg);transition:transform .18s}
+:root:root:root:root .open>.foldhead .chev::after,:root:root:root:root .open>.dfh .foldhead .chev::after{transform:rotate(45deg);top:6px}
+:root:root:root:root .foldhead .ttl{font-family:var(--f-display);font-size:16px;font-weight:700;white-space:nowrap;flex:0 0 auto}
+:root:root:root:root .foldhead .chips{display:flex;gap:6px;flex-wrap:nowrap;flex:0 0 auto}
+:root:root:root:root .foldhead .sum{margin-left:auto;min-width:0;flex:0 1 auto;font-size:12.5px;color:#94a3b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right}
+:root:root:root:root .foldbody{display:flex;flex-direction:column;gap:8px;padding:0 14px 14px}
+:root:root:root:root .cfold.open{border-color:rgba(56,189,248,.35)}
+:root:root:root:root .dfold{display:flex;flex-direction:column;gap:6px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);padding:0 8px 8px}
+:root:root:root:root .dfold.open{border-color:rgba(56,189,248,.3)}
+:root:root:root:root .dfh{display:flex;align-items:center;gap:8px}
+:root:root:root:root .dfh .foldhead{height:48px;padding:0 4px;flex:1 1 auto;width:auto;min-width:0}
+:root:root:root:root .dfold.sub{background:rgba(255,255,255,.02);padding:0 6px 6px}
+:root:root:root:root .dfold.sub .foldhead{height:44px}
+:root:root:root:root .hsec{display:flex;align-items:center;gap:10px;margin:4px 2px 0;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#94a3b8;font-weight:600;white-space:nowrap}
+:root:root:root:root .hsec .ln{flex:1 1 auto;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.2),transparent)}
+/* one-line rows, same height */
+:root:root:root:root .srows .srow{flex-wrap:nowrap;height:52px;min-height:0;padding:0 8px 0 10px;gap:8px}
+:root:root:root:root .smain{flex-direction:row;align-items:center;gap:8px;overflow:hidden}
+:root:root:root:root .smain small{flex:1 1 auto;min-width:0}
+:root:root:root:root .srows .tick{min-height:0;padding:0}
+:root:root:root:root .srows .snum{min-width:24px}
+:root:root:root:root .srows.scrolly{max-height:300px}
+:root:root:root:root .srow .amtbtn,:root:root:root:root .srow .amtlock{flex:0 0 auto}
+:root:root:root:root .srows>*,:root:root:root:root .foldbody>*{flex:0 0 auto}
+:root:root:root:root .xrow{height:52px;min-height:0;padding:0 12px;margin-bottom:0}
+:root:root:root:root .xmain{flex-direction:row;align-items:center;gap:8px;flex:1 1 auto;overflow:hidden}
+:root:root:root:root .xmain b{white-space:nowrap;flex:0 0 auto}
+:root:root:root:root .xmeta{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;display:block}
+:root:root:root:root .xamt{flex:0 0 auto}
+:root:root:root:root .facts{grid-auto-rows:1fr}
+:root:root:root:root .fact{min-height:58px;justify-content:center}
+/* layout */
+:root:root:root:root .accts{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+:root:root:root:root .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+:root:root:root:root .moregrid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+:root:root:root:root .moregrid>div{display:flex;flex-direction:column;gap:14px;min-width:0}
+@media (min-width:1000px){:root:root:root:root .moregrid{grid-template-columns:minmax(0,1fr) 400px;align-items:start}}
+:root:root:root:root .scroll{overflow-x:auto;max-width:100%}
+:root:root:root:root .moregrid .row .btn{flex:1 1 150px}
+:root:root:root:root .addrow .btn{flex:1 1 150px}
+@media (max-width:599px){
+:root:root:root:root .addrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+:root:root:root:root .addrow .btn{min-height:44px;padding:0 8px;font-size:14px}
+:root:root:root:root .addrow .btn:last-child:nth-child(odd){grid-column:1/-1}
+:root:root:root:root .btn,:root:root:root:root .btn.sm{min-height:44px}
+:root:root:root:root input,:root:root:root:root select,:root:root:root:root textarea{font-size:16px}
+:root:root:root:root .tabs button{min-height:40px}
+:root:root:root:root .brand h1{font-size:17px;line-height:1.15}
+:root:root:root:root .who{min-height:40px;padding:3px 12px;flex-direction:column;align-items:flex-start;gap:0;border-radius:14px}
+:root:root:root:root .who .lbl{font-size:9px;line-height:1.1}
+:root:root:root:root .who .nm{font-size:13.5px;line-height:1.2}
+:root:root:root:root .tipbtn{width:34px;height:34px}
+:root:root:root:root .chead h2{font-size:17px}
+:root:root:root:root .cols{grid-template-columns:minmax(0,1fr)}
+:root:root:root:root .foldhead{gap:6px;padding:0 12px;height:46px}
+:root:root:root:root .foldhead .ttl{font-size:15px}
+:root:root:root:root .foldhead .chips .chip{font-size:10.5px;padding:0 7px}
+:root:root:root:root .foldhead .sum{font-size:11.5px}
+:root:root:root:root .foldhead .chev{width:22px;height:22px}
+:root:root:root:root .dfh .foldhead{padding:0 2px;height:44px}
+:root:root:root:root .stat .k{font-size:9.5px;letter-spacing:.06em}
+:root:root:root:root .stat[data-ic]::after,:root:root:root:root .colh[data-ic]::after{width:22px;height:22px;top:8px;right:8px;border-radius:7px;background-size:13px}
+:root:root:root:root .stat[data-ic] .k,:root:root:root:root .colh[data-ic] b{padding-right:26px}
+:root:root:root:root .totv b{font-size:26px}
+:root:root:root:root .srows .smain small{display:none}
+:root:root:root:root .srows .smain b{font-size:14px}
+:root:root:root:root .acct{padding:14px 12px}
+:root:root:root:root .dfold{padding:0 6px 6px}
+:root:root:root:root .srows .srow{gap:6px;padding:0 8px}
+:root:root:root:root .srows .snum{min-width:22px;font-size:13px}
+:root:root:root:root .srow .amtbtn,:root:root:root:root .srow .amtlock{font-size:13px;padding:2px 4px;min-height:34px}
+:root:root:root:root .srows .tick input{width:40px;height:24px}
+:root:root:root:root .srows .tick input::before{width:16px;height:16px}
+:root:root:root:root .srows .tick input:checked::before{transform:translateX(16px)}
+:root:root:root:root .smain b{overflow:hidden;text-overflow:ellipsis}
+}
+:root:root:root:root .noyr .yr{display:none}
+@media (max-width:440px){:root:root:root:root .sd{display:none}}
+@media (max-width:380px){:root:root:root:root .srow .yr{display:none}:root:root:root:root .foldhead .chips .chip:nth-child(n+2){display:none}:root:root:root:root .brand h1{font-size:15.5px}:root:root:root:root .lgd{font-size:11px}:root:root:root:root .chead h2{font-size:16px}}
 [hidden]{display:none!important}
 .linkbtn{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;font:inherit;cursor:pointer}
 #gate{max-width:420px;margin:10vh auto 0;padding:0 16px;display:flex;flex-direction:column;gap:14px}
@@ -484,7 +703,7 @@ const csvCell=v=>{const s=String(v==null?'':v);return /[",\n\r]/.test(s)?'"'+s.r
 
 /* ---------- state ---------- */
 const LS='credit-loans-tracker-v1';
-let ST={sim:{k:0,money:{},months:{}},settings:null,accts:new Map(),pays:new Map(),sample:false,tab:'due',sched:{},plog:{},db:null,dl:null,ai:null,aiCaps:null,note:'',readOnly:false,payAcct:'',histN:60,accFilter:'active',needRender:false};
+let ST={sim:{k:0,money:{},months:{}},settings:null,accts:new Map(),pays:new Map(),sample:false,tab:'due',sched:{},plog:{},db:null,dl:null,ai:null,aiCaps:null,note:'',readOnly:false,payAcct:'',histN:60,accFilter:'active',needRender:false,fold:{}};
 let P={settings:false,accts:{},pays:{}};
 let R={settings:undefined,accts:undefined,pays:undefined};
 let MODAL=null,scanCtl=null,flushing=false,retryT=null,toastT=null;
@@ -634,8 +853,14 @@ function toast(t,ms,cls){
 const warn=t=>toast('\u26A0 '+t,2500,'warn');
 
 /* ---------- views ---------- */
+function tipBtn(tip){return '<button class="tipbtn" type="button" aria-label="Help" aria-expanded="false"></button><div class="tippop" role="note">'+tip+'</div>'}
+function chead(title,tip,extra){return '<div class="chead"><h2>'+title+'</h2>'+(extra||'')+(tip?tipBtn(tip):'')+'</div>'}
+function foldHead(attrs,open,title,chips,sum){return '<button class="foldhead" type="button" '+attrs+' aria-expanded="'+open+'"><span class="chev" aria-hidden="true"></span><span class="ttl">'+title+'</span>'+(chips?'<span class="chips">'+chips+'</span>':'')+'<span class="sum">'+sum+'</span></button>'}
+function foldCard(k,title,def,chips,sum,body){const open=ST.fold[k]===undefined?def:ST.fold[k];return '<div class="card cfold'+(open?' open':'')+'">'+foldHead('data-a="fold" data-k="'+esc(k)+'"',open,title,chips,sum)+(open?'<div class="foldbody">'+body+'</div>':'')+'</div>'}
+function foldRow(k,title,def,chips,sum,body){const open=ST.fold[k]===undefined?def:ST.fold[k];return '<div class="dfold sub'+(open?' open':'')+'">'+foldHead('data-a="fold" data-k="'+esc(k)+'"',open,title,chips,sum)+(open?'<div class="srows">'+body+'</div>':'')+'</div>'}
 function header(){
-  return '<div class="brand"><h1>Credit Card and Loans Tracker</h1><p>What to pay, how much, and when</p></div><div class="small muted syncnote">'+esc(ST.note)+'</div>';
+  const fl=ST.accFilter||'active',lbl={active:'Active accounts',all:'All accounts',paid:'Paid off'}[fl];
+  return '<div class="top"><div class="brand"><h1>Credit Card and Loans Tracker</h1></div><div class="hdrr">'+tipBtn('<span class="syncnote">'+esc(ST.note)+'</span>')+'<button class="who" data-a="accmenu" aria-label="Choose which accounts to show"><span class="lbl">Showing</span><span class="nm">'+lbl+'</span></button></div></div>';
 }
 function banners(){
   let h='';
@@ -676,7 +901,7 @@ function ring(paid,total){
 function schedRow(a,r,nextN,firstUn,lastPaid,s,dis){
   const id=esc(a.id);let st,cls='srow';
   if(r.paid){cls+=' done';st='Paid'+(r.tick&&r.tick.d?' on '+fShort(r.tick.d):'')}
-  else if(r.n===nextN){st=s.st==='overdue'?'Overdue':s.st==='covered'?'Covered, tick it':'Due next';if(s.st==='overdue')cls+=' over'}
+  else if(r.n===nextN){st=s.st==='overdue'?'Overdue':s.st==='covered'?'Covered, tick it':'Due next';cls+=s.st==='overdue'?' over':' next'}
   else if(daysBetween(todayStr(),r.date)<0){st='Past due';cls+=' over'}
   else st='Upcoming';
   const part=!r.paid&&r.part>0.005?' · '+$m(r.part)+' paid':'';
@@ -684,7 +909,7 @@ function schedRow(a,r,nextN,firstUn,lastPaid,s,dis){
   const lockMsg=r.paid?'Untick the later months first. Month '+lastPaid+' is the last one paid.':'Tick the months in order. Month '+firstUn+' is next.';
   const amt=r.paid?'<button class="amtlock mono" data-lock="'+(r.n===lastPaid?'Month '+r.n+' is paid. Untick it to change its amount or due date.':'Month '+r.n+' is paid. Untick month '+lastPaid+' first, then the ones before it, to change its amount or due date.')+'">'+$m(r.amt)+' 🔒</button>':
     '<button class="amtbtn mono" data-a="editamt" data-id="'+id+'" data-n="'+r.n+'"'+dis+' aria-label="Change the amount for month '+r.n+'">'+$m(r.amt)+' ✎</button>';
-  return '<div class="'+cls+'"><span class="snum mono">#'+r.n+'</span><span class="smain"><b>'+fShort(r.date)+' '+r.date.slice(0,4)+'</b><small>'+st+part+'</small></span>'+amt+
+  return '<div class="'+cls+'"><span class="snum mono">#'+r.n+'</span><span class="smain"><b>'+fShort(r.date)+'<i class="yr" style="font-style:normal"> '+r.date.slice(0,4)+'</i></b><small>'+st+part+'</small></span>'+amt+
     '<label class="tick'+(canTick?'':' locked')+'"'+(canTick?'':' data-lock="'+esc(lockMsg)+'"')+'><input type="checkbox"'+(r.paid?' checked':'')+(canTick?(r.paid?' data-c="untick"':' data-c="tick"')+' data-id="'+id+'" data-n="'+r.n+'"'+dis:' tabindex="-1"')+' aria-label=""'+(r.paid?'Unmark':'Mark')+' month '+r.n+' as paid"></label></div>';
 }
 function schedHtml(a,s){
@@ -699,9 +924,12 @@ function schedHtml(a,s){
     const un=rows.filter(r=>!r.paid),paid=rows.filter(r=>r.paid);
     list=(paid.length?[paid[paid.length-1]]:[]).concat(s.st==='clear'?[]:un.slice(0,1));
   }
-  let h='<div class="sched"><div class="shead'+(a.pl?' shrow':'')+'"><span>'+(open?'Payments, month by month':'Last paid and next due')+'</span>'+(a.pl?'<button class="pillbtn" data-a="addmonth" data-id="'+id+'"'+dis+'>+ Add month</button>':'')+'</div><div class="'+(open?'srows scrolly':'srows')+'">'+list.map(r=>schedRow(a,r,nextN,firstUn,lastPaid,s,dis)).join('')+'</div>';
-  h+='<button class="btn sm" data-a="sched" data-id="'+id+'">'+(open?'Show fewer':'View all '+rows.length+' months')+'</button>';
-  return h+'</div>';
+const pc=rows.filter(r=>r.paid).length,nx=rows.find(r=>!r.paid);
+  const chips='<span class="chip good">'+pc+' of '+rows.length+' paid</span>';
+  const sum=nx&&s.st!=='clear'?'Next '+fShort(nx.date)+'<span class="sd"> · '+$m(Math.max(0,nx.amt-nx.part))+'</span>':'All paid';
+  let prevY='';
+  const body=list.map(r=>{const y=r.date.slice(0,4);let sep='';if(open&&rows.length>12&&y!==prevY)sep='<div class="hsec"><span>'+y+'</span><i class="ln"></i></div>';prevY=y;return sep+schedRow(a,r,nextN,firstUn,lastPaid,s,dis)}).join('');
+  return '<div class="sched dfold'+(open?' open':'')+'"><div class="dfh">'+foldHead('data-a="sched" data-id="'+id+'"',open,'Schedule',chips,sum)+(a.pl?'<button class="pillbtn" data-a="addmonth" data-id="'+id+'"'+dis+'>+ Add month</button>':'')+'</div><div class="'+(open?'srows scrolly'+(rows.length>12?' noyr':''):'srows')+'">'+body+'</div></div>';
 }
 // Does the schedule add up to the total loan amount? Only reported when it does not.
 function loanOff(a){
@@ -716,12 +944,33 @@ function openLoanWarn(id){
   showModal('<h2>Check the months</h2><div class="small">The months add up to <b>'+$m(o.sum)+'</b> but the total loan amount is <b>'+$m(o.tot)+'</b> ('+$m(Math.abs(o.diff))+(o.diff>0?' too much':' short')+'). Edit a month, or fix it in one tap.</div>'+
     '<div class="row" id="mact">'+(o.last?'<button class="btn pri" data-a="adjlast" data-id="'+esc(id)+'">Set month '+o.last.n+' to '+$m(o.w)+'</button>':'')+'<button class="btn" data-a="editacct" data-id="'+esc(id)+'">Edit loan</button><button class="btn" data-a="mclose">Close</button></div>',{kind:'warn'});
 }
-function payLog(a){
+function payLog(a,s){
   const all=payList().filter(p=>p.acct===a.id&&!p.inst).sort((x,y)=>x.d<y.d?1:x.d>y.d?-1:(y.c||0)-(x.c||0));
   if(!all.length)return '';
-  const open=!!ST.plog[a.id],list=open?all:all.slice(0,1);
-  const rows=list.map(p=>'<button class="xrow" data-a="editpay" data-id="'+esc(p.id)+'"><span class="xmain"><b>'+fDate(p.d)+'</b>'+(p.note?'<span class="xmeta"><span>'+esc(p.note)+'</span></span>':'')+'</span><span class="xamt mono">'+$m(p.amt)+' ✎</span></button>').join('');
-  return '<div class="sched"><div class="shead">'+(open?'Payments you logged':'Last payment logged')+' ('+all.length+')</div><div class="'+(open?'srows scrolly':'srows')+'">'+rows+'</div>'+(all.length>1?'<button class="btn sm" data-a="plog" data-id="'+esc(a.id)+'">'+(open?'Show fewer':'View all '+all.length+' payments')+'</button>':'')+'</div>';
+  const open=!!ST.plog[a.id],last=all[0];
+  const row=p=>'<button class="xrow" data-a="editpay" data-id="'+esc(p.id)+'"><span class="xmain"><b>'+fDate(p.d)+'</b>'+(p.note?'<span class="xmeta"><span>'+esc(p.note)+'</span></span>':'')+'</span><span class="xamt mono">'+$m(p.amt)+' ✎</span></button>';
+  let body;
+  if(!open)body=row(last);
+  else{
+    const nowMk=todayStr().slice(0,7),wk=!!s&&['paid','clear'].indexOf(s.st)<0;
+    const mon=d=>{const p=d.split('-').map(Number),t=new Date(Date.UTC(p[0],p[1]-1,p[2]));t.setUTCDate(t.getUTCDate()-((t.getUTCDay()+6)%7));return t.toISOString().slice(0,10)};
+    const wkLab=(m,mk)=>{const p=m.split('-').map(Number),st=new Date(Date.UTC(p[0],p[1]-1,p[2])),en=new Date(Date.UTC(p[0],p[1]-1,p[2]+6));const m0=new Date(Date.UTC(+mk.slice(0,4),+mk.slice(5)-1,1)),m1=new Date(Date.UTC(+mk.slice(0,4),+mk.slice(5),0));const x=st<m0?m0:st,y=en>m1?m1:en;return MON[x.getUTCMonth()]+' '+x.getUTCDate()+' – '+y.getUTCDate()};
+    const groups=[];
+    all.forEach(p=>{const mk=p.d.slice(0,7),w=wk&&mk===nowMk,key=w?'w'+mon(p.d):'m'+mk;let g=groups[groups.length-1];if(!g||g.key!==key){g={key:key,w:w,mk:mk,items:[]};groups.push(g)}g.items.push(p)});
+    if(groups.length<2)body=all.map(row).join('');
+    else{
+      let secW=false,secM=false;
+      body=groups.map((g,gi)=>{
+        const tot=g.items.reduce((t,p)=>t+p.amt,0);
+        let sec='';
+        if(g.w&&!secW){secW=true;sec='<div class="hsec"><span>'+mShort(nowMk)+', by week until paid</span><i class="ln"></i></div>'}
+        if(!g.w&&!secM){secM=true;sec='<div class="hsec"><span>By month</span><i class="ln"></i></div>'}
+        const title=g.w?wkLab(g.key.slice(1),g.mk):mShort(g.mk);
+        return sec+foldRow('pl-'+a.id+'-'+g.key,title,gi===0,'<span class="chip">'+g.items.length+'</span>',$m(tot),g.items.map(row).join(''));
+      }).join('');
+    }
+  }
+  return '<div class="sched dfold'+(open?' open':'')+'"><div class="dfh">'+foldHead('data-a="plog" data-id="'+esc(a.id)+'"',open,'Payments logged','<span class="chip">'+all.length+'</span>','<span class="sd">'+fShort(last.d)+' · </span>'+$m(last.amt))+'</div><div class="'+(open?'srows scrolly':'srows')+'">'+body+'</div></div>';
 }
 function acctCard(a,s){
   if(a.kind==='bill')return billCard(a,s);
@@ -753,7 +1002,7 @@ function acctCard(a,s){
       '<div class="fact"><span class="k">'+(a.pl?'Last bill':'Final payment')+'</span><span class="v">'+(fin?mShort(fin.slice(0,7)):'–')+'</span></div></div>'+
       schedHtml(a,s);
   }
-  return '<div class="acct'+(s.st==='clear'?' cleared':'')+'"><div class="ahead"><h3>'+esc(a.name)+'</h3>'+tags+'</div>'+body+payLog(a)+(a.note?'<div class="small muted">'+esc(a.note)+'</div>':'')+
+  return '<div class="acct'+(s.st==='clear'?' cleared':'')+'"><div class="ahead"><h3>'+esc(a.name)+'</h3>'+tags+'</div>'+body+payLog(a,s)+(a.note?'<div class="small muted">'+esc(a.note)+'</div>':'')+
     '<div class="abtns"><button class="btn pri" data-a="logpay" data-id="'+id+'"'+(dis||(s.st==='clear'?' disabled title="Paid off"':''))+'>'+(s.st==='clear'?'Paid off':card?'Log payment':a.pl?'Partial payment':'Extra or partial payment')+'</button><button class="btn" data-a="editacct" data-id="'+id+'"'+dis+'>'+(card?'Update statement':'Edit or rescan')+'</button></div></div>';
 }
 function accView(){
@@ -766,14 +1015,14 @@ function accView(){
   const cb=cards.reduce((s,a)=>s+a.bal,0),cl=cards.reduce((s,a)=>s+a.limit,0);
   const mins=active.reduce((s,a)=>s+(a.min||0),0);
   const loanLeft=list.filter(a=>a.kind==='loan').reduce((s,a)=>s+a.bal,0);
-  const stats='<div class="stats"><div class="stat"><span class="k">Total owed</span><span class="v">'+$m(owed)+'</span><span class="s">'+active.length+' active account'+(active.length===1?'':'s')+'</span></div>'+
-    '<div class="stat"><span class="k">Credit used</span><span class="v">'+(cl>0?Math.round(100*cb/cl)+'%':'–')+'</span><span class="s">'+(cl>0?$m(cb)+' of '+$m(cl):'no card limits yet')+'</span></div>'+
-    '<div class="stat"><span class="k">Loan payments left</span><span class="v">'+$m(loanLeft)+'</span><span class="s">still to pay on loans</span></div>'+
-    '<div class="stat"><span class="k">Minimums each month</span><span class="v">'+$m(mins)+'</span></div>'+(bills.length?'<div class="stat wide"><span class="k">Recurring bills each month</span><span class="v">'+$m(billSum)+'</span><span class="s">'+bills.length+' recurring bill'+(bills.length===1?'':'s')+'</span></div>':'')+'</div>';
+  const stats='<div class="stats"><div class="stat" data-ic="money"><span class="k">Total owed</span><span class="v">'+$m(owed)+'</span><span class="s">'+active.length+' active account'+(active.length===1?'':'s')+'</span></div>'+
+    '<div class="stat" data-ic="pie"><span class="k">Credit used</span><span class="v">'+(cl>0?Math.round(100*cb/cl)+'%':'–')+'</span><span class="s">'+(cl>0?$m(cb)+' of '+$m(cl):'no card limits yet')+'</span></div>'+
+    '<div class="stat" data-ic="clock"><span class="k">Loan payments left</span><span class="v">'+$m(loanLeft)+'</span><span class="s">still to pay on loans</span></div>'+
+    '<div class="stat" data-ic="check"><span class="k">Minimums each month</span><span class="v">'+$m(mins)+'</span></div>'+(bills.length?'<div class="stat wide" data-ic="repeat"><span class="k">Recurring bills each month</span><span class="v">'+$m(billSum)+'</span><span class="s">'+bills.length+' recurring bill'+(bills.length===1?'':'s')+'</span></div>':'')+'</div>';
   const add='<div class="addrow"><button class="btn pri" data-a="addcard"'+dis+'>+ Credit card</button><button class="btn pri" data-a="addloan"'+dis+'>+ Loan</button>'+'<button class="btn pri" data-a="addpaylater"'+dis+'>+ Paylater</button><button class="btn pri" data-a="addcredit"'+dis+'>+ Revolving credit</button><button class="btn pri" data-a="addbill"'+dis+'>+ Recurring bill</button></div>';
   const sel='';
-  const body=rows.length?'<div class="accts">'+rows.map(r=>acctCard(r.a,r.s)).join('')+'</div>':'<div class="card"><div class="empty"><b>'+(allRows.length?(fl==='paid'?'Nothing paid off yet.':'No active accounts.'):'No accounts yet.')+'</b><br>'+(allRows.length?(nPaid&&fl!=='paid'?'Your paid off accounts are kept. Choose "All accounts" above to see them.':''):'Add a credit card, a loan or a paylater account to start. You can scan a screenshot inside the form.')+'</div></div>';
-  return '<div class="card">'+stats+'</div>'+add+sel+body+(rows.length?'<div class="foot">The tick on a card meter marks 30% of the limit, a common target for card use.</div>':'');
+  const body=rows.length?'<div class="accts">'+rows.map(r=>r.s.st==='clear'?foldCard('acc-'+r.a.id,esc(r.a.name),false,'<span class="chip acc">'+kindOf(r.a)+'</span><span class="chip good">'+(r.s.kind==='loan'?'Paid off':'Cleared')+'</span>',r.a.total>0?$m(r.a.total):(r.a.orig>0?$m(r.a.orig):''),acctCard(r.a,r.s)):acctCard(r.a,r.s)).join('')+'</div>':'<div class="card"><div class="empty"><b>'+(allRows.length?(fl==='paid'?'Nothing paid off yet.':'No active accounts.'):'No accounts yet.')+'</b><br>'+(allRows.length?(nPaid&&fl!=='paid'?'Your paid off accounts are kept. Choose "All accounts" above to see them.':''):'Add a credit card, a loan or a paylater account to start. You can scan a screenshot inside the form.')+'</div></div>';
+  return '<div class="card">'+chead('Accounts','The tick on a card meter marks 30% of the limit, a common target for card use.<br>Tap <b>Showing</b> at the top (or press and hold the Accounts tab) to choose active, all or paid off accounts.','<span class="lgd"><i class="mk"></i>30% of limit</span>')+stats+add+'</div>'+sel+body;
 }
 function dueRow(r){
   const a=r.a,s=r.s,card=isCardLike(a),dis=ST.readOnly?' disabled':'',id=esc(a.id);
@@ -825,7 +1074,7 @@ function dueView(){
   const paidIn=k=>{const c=cyc[k],out=[];acctList().forEach(a=>{if(a.kind==='bill'){(a.hist||[]).forEach((h,i)=>{if(h.due>=c.from&&h.due<=c.to)out.push({a:a,r:{n:i+1,date:h.due,amt:h.amt,bill:true}})});return}if(a.kind!=='loan')return;rowsOf(a).forEach(r=>{if(r.paid&&r.date>=c.from&&r.date<=c.to)out.push({a:a,r:r})})});return out.sort((x,y)=>x.r.date<y.r.date?-1:x.r.date>y.r.date?1:0)};
   const paidTile=x=>{const dt=x.r.date.split('-').map(Number);return '<div class="dm done"><div class="dmtop"><span class="dmd">'+dt[2]+' '+MON[dt[1]-1]+'</span><span class="chip good">Paid</span></div><b class="dmn">'+esc(x.a.name)+'</b><div class="dma mono">'+$m(x.r.amt)+'</div><small class="muted">'+(x.r.bill?'Recurring bill · month '+x.r.n:'Month '+x.r.n+(x.a.term>0?' of '+x.a.term:''))+'</small></div>'};
   const inC=k=>cur.filter((r,i)=>idxs[i]===k),shown=[].concat.apply([],show.map(inC)),hidden=cur.length-shown.length;
-  const total='<div class="totalbar"><span class="k">Total to pay</span><b class="mono">'+$m(sumL(shown))+'</b><small>'+shown.length+' bill'+(shown.length===1?'':'s')+' · minimums only '+$m(minL(shown.filter(r=>!r.locked))+shown.filter(r=>r.locked).reduce((t,r)=>t+r.s.left,0))+'</small></div>';
+  const total='<div class="totalbar">'+chead('Total to pay','<b>How the cutoffs work.</b> Each salary pays the bills due after that payday up to the next one. Change paydays in More.<br>A cutoff stays on screen until its last day has passed, even when everything in it is paid. Bills can only be paid once that payday has arrived, and the earlier cutoff is paid first (grayed out until then). Credit cards are the exception: pay the minimum or more any time.<br>A bill that misses its due date stays in its cutoff until that cutoff is over, then moves to Overdue (always payable).<br>Tick a loan month paid here when you pay it; update cards and paylater by scanning or entering the new statement.','<span class="lgd">Paydays '+paydays().join(' · ')+'</span>')+'<div class="totv"><b class="mono">'+$m(sumL(shown))+'</b><small>'+shown.length+' bill'+(shown.length===1?'':'s')+' · minimums only '+$m(minL(shown.filter(r=>!r.locked))+shown.filter(r=>r.locked).reduce((t,r)=>t+r.s.left,0))+'</small></div></div>';
   let alert='';
   if(late.length){
     const n=late.length,lateAmt=r2(late.reduce((t,r)=>t+r.tot,0));
@@ -836,12 +1085,12 @@ function dueView(){
   let h=total+alert+'<div class="cols">';
   show.forEach(k=>{
     const c=cyc[k],g=inC(k),pd=paidIn(k);
-    h+='<div class="col"><div class="colh"><b>'+fShort(c.pay)+' salary</b><span class="mono">'+$m(sumL(g))+'</span><small>bills due '+fShort(c.from)+' to '+fShort(c.to)+' · '+(g.length?g.length+' bill'+(g.length===1?'':'s'):pd.length?'all paid':'none')+'</small></div>'+(g.length?g.map(x=>{const gg=x.a.kind==='card'?null:cyc[k].pay>today?Object.assign({},cyc[k],{why:'salary'}):(k>first?Object.assign({},cyc[first],{why:'order'}):null);return dueMini(gg?Object.assign({},x,{gate:gg}):x)}).join(''):'')+pd.map(paidTile).join('')+(!g.length&&!pd.length?'<div class="small muted">Nothing due</div>':'')+'</div>';
+    h+='<div class="col"><div class="colh" data-ic="calendar"><b>'+fShort(c.pay)+' salary</b><span class="mono">'+$m(sumL(g))+'</span><small>bills due '+fShort(c.from)+' to '+fShort(c.to)+' · '+(g.length?g.length+' bill'+(g.length===1?'':'s'):pd.length?'all paid':'none')+'</small></div>'+(g.length?g.map(x=>{const gg=x.a.kind==='card'?null:cyc[k].pay>today?Object.assign({},cyc[k],{why:'salary'}):(k>first?Object.assign({},cyc[first],{why:'order'}):null);return dueMini(gg?Object.assign({},x,{gate:gg}):x)}).join(''):'')+pd.map(paidTile).join('')+(!g.length&&!pd.length?'<div class="small muted">Nothing due</div>':'')+'</div>';
   });
   h+='</div>';
   if(hidden>0)h+='<div class="small muted" style="text-align:center">'+hidden+' more bill'+(hidden===1?'':'s')+' in later cutoffs show up when their cutoff starts.</div>';
-  if(other.length)h+='<div class="dlist"><div class="monthhead"><span>Needs your update</span><span></span></div>'+other.map(dueRow).join('')+'</div>';
-  return h+'<div class="foot">Each salary pays the bills due after that payday up to the next one. Paydays: '+paydays().join(', ')+' (change them in More). A cutoff stays on screen until its last day has passed, even when everything in it is paid. Bills can only be paid once that payday has arrived, and the earlier cutoff is paid first (grayed out until then). Credit cards are the exception: pay the minimum or more any time. A bill that misses its due date stays in its cutoff until that cutoff is over, then moves to Overdue (always payable). Tick a loan month paid here when you pay it; update cards and paylater by scanning or entering the new statement.</div>';
+  if(other.length)h+=foldCard('needs','Needs your update',true,'<span class="chip amber">'+other.length+'</span>',other.length+' account'+(other.length===1?'':'s'),'<div class="dlist">'+other.map(dueRow).join('')+'</div>');
+  return h;
 }
 /* ---------- cutoff planner ---------- */
 function cutModel(){
@@ -964,7 +1213,7 @@ function simCard(){
   const q=simKey(),m=q.m,dis=ST.readOnly?' disabled':'',mv=ST.sim.money[q.key];
   const c0=m.cyc[q.k],n0=m.cyc[q.k?0:1];
   const chips='<button class="btn simcut" data-a="simcut" aria-label="Switch cutoff"><b>'+fShort(c0.pay)+' salary <span class="simsw">\u21C5</span></b><span>bills '+fShort(c0.from)+' to '+fShort(c0.to)+'</span><small>'+(q.k?'Next cutoff. Tap to go back to the current one.':'Current cutoff. Tap to plan the next one ('+fShort(n0.pay)+' salary).')+'</small></button>';
-  return '<div class="card simtile"><h2>Cutoff planner</h2><div class="small muted">Pick a cutoff, enter the money you will have, and get the order to pay everything. If you are short, revolving credit is paid first and borrowed again.</div>'+chips+
+  return '<div class="card simtile">'+chead('Cutoff planner','Pick a cutoff, enter the money you will have, and get the order to pay everything. If you are short, revolving credit is paid first and borrowed again.')+chips+
     '<label class="field"><span>Money I have for this cutoff</span><input type="number" id="sim_money" inputmode="decimal" step="any" min="0" placeholder="e.g. 10000" value="'+numAttr(mv==null?'':mv)+'"'+dis+'></label><div id="simout">'+simOut()+'</div></div>';
 }
 function simUpdate(){
@@ -974,11 +1223,11 @@ function simUpdate(){
 }
 function moreView(){
   const dis=ST.readOnly?' disabled':'';
-  return simCard()+'<div class="card"><h2>Paydays</h2><div class="small muted">Days of the month you get paid. The Due tab splits what to pay by these.</div><div class="row"><label class="field" style="flex:0 1 200px"><span>Paydays (for example 15, 30)</span><input type="text" id="payIn" data-c="paydays" value="'+esc(paydays().join(', '))+'" maxlength="14" inputmode="numeric"></label></div></div>'+
-    '<div class="card"><h2>Currency</h2><div class="row"><label class="field" style="flex:0 1 140px"><span>Symbol</span><input type="text" id="curIn" data-c="cur" value="'+esc(cur())+'" maxlength="4"></label></div></div>'+
-    '<div class="card"><h2>Backup</h2><div class="small muted">'+(ST.db&&!ST.sample?'Your data syncs through your Google sign-in, so only the allowed accounts see it on any device. A backup file is still a good habit.':'Sync is off right now, so data is saved only in this browser. It syncs again when you are back online.')+'</div>'+
-    '<div class="row"><button class="btn" data-a="backup">Save backup (JSON)</button><button class="btn" data-a="csv">Payments for Excel (CSV)</button><button class="btn" data-a="restoreui"'+dis+'>Restore from backup</button></div></div>'+
-    '<div class="foot">Do not type full card or account numbers here. A nickname is enough.<br>App v30 web'+(window.APP_USER?' \u00b7 '+esc(window.APP_USER):'')+' \u00b7 <button class="linkbtn" data-a="signout">Sign out</button></div>';
+  const set='<div class="card">'+chead('Paydays and currency','<b>Paydays</b> are the days of the month you get paid (for example 15, 30). The Due tab splits what to pay by these.<br>The currency symbol is shown before every amount.')+'<div class="row"><label class="field" style="flex:1 1 170px"><span>Paydays (for example 15, 30)</span><input type="text" id="payIn" data-c="paydays" value="'+esc(paydays().join(', '))+'" maxlength="14" inputmode="numeric"></label><label class="field" style="flex:0 1 110px"><span>Symbol</span><input type="text" id="curIn" data-c="cur" value="'+esc(cur())+'" maxlength="4"></label></div></div>';
+  const bk='<div class="card">'+chead('Backup',(ST.db&&!ST.sample?'Your data syncs through your Google sign-in, so only the allowed accounts see it on any device. A backup file is still a good habit.':'Sync is off right now, so data is saved only in this browser. It syncs again when you are back online.')+'<br><b>Show backup code</b> lets you copy the backup as text when saving a file is not possible.')+
+    '<div class="row"><button class="btn" data-a="backup">Save backup (JSON)</button><button class="btn" data-a="bkshow">Show backup code</button><button class="btn" data-a="csv">Payments for Excel (CSV)</button><button class="btn" data-a="restoreui"'+dis+'>Restore from backup</button></div></div>';
+  return '<div class="moregrid"><div>'+simCard()+'</div><div>'+set+bk+'</div></div>'+
+    '<div class="foot">Do not type full card or account numbers here. A nickname is enough.<br>App v31 web'+(window.APP_USER?' \u00b7 '+esc(window.APP_USER):'')+' \u00b7 <button class="linkbtn" data-a="signout">Sign out</button></div>';
 }
 function render(){
   if(!ST.settings)return;
@@ -986,7 +1235,9 @@ function render(){
   if(a&&app.contains(a)&&(a.tagName==='INPUT'||a.tagName==='TEXTAREA'||a.tagName==='SELECT')){ST.needRender=true;return}
   ST.needRender=false;
   const v=ST.tab==='more'?moreView():ST.tab==='acc'?accView():dueView();
+  const y0=window.scrollY,h0=app.offsetHeight;app.style.minHeight=h0+'px';
   app.innerHTML=header()+banners()+tabs()+v;
+  window.scrollTo(0,y0);app.style.minHeight='';
 }
 
 /* ---------- dialogs ---------- */
@@ -1189,15 +1440,15 @@ function undoPaid(id,n){
 function billSched(a,s){
   const id=esc(a.id),dis=ST.readOnly?' disabled':'',h=a.hist||[],n=h.length+1,due=s.next,open=!!ST.sched[a.id];
   const done=(x,i)=>{const last=i===h.length-1,m=i+1;
-    return '<div class="srow done"><span class="snum mono">#'+m+'</span><span class="smain"><b>'+fShort(x.due)+' '+x.due.slice(0,4)+'</b><small>Paid '+fShort(x.d)+'</small></span>'+
+    return '<div class="srow done"><span class="snum mono">#'+m+'</span><span class="smain"><b>'+fShort(x.due)+'<i class="yr" style="font-style:normal"> '+x.due.slice(0,4)+'</i></b><small>Paid '+fShort(x.d)+'</small></span>'+
       '<button class="amtlock mono" data-lock="'+(last?'Month '+m+' is paid. Untick it to change its amount or due date.':'Month '+m+' is paid. Untick month '+h.length+' first, then the ones before it, to change its amount or due date.')+'">'+$m(x.amt)+' 🔒</button>'+
       '<label class="tick'+(last?'':' locked')+'"'+(last?'':' data-lock="Untick the later months first. Month '+h.length+' is the last one paid."')+'><input type="checkbox" checked'+(last?' data-c="untick" data-id="'+id+'" data-n="'+m+'"'+dis:' tabindex="-1"')+' aria-label="Unmark month '+m+' as paid"></label></div>'};
-  const cur='<div class="srow'+(s.st==='overdue'?' over':'')+'"><span class="snum mono">#'+n+'</span><span class="smain"><b>'+fShort(due)+' '+due.slice(0,4)+'</b><small>'+(s.st==='overdue'?'Overdue':'Due next')+'</small></span>'+
+  const cur='<div class="srow'+(s.st==='overdue'?' over':'')+'"><span class="snum mono">#'+n+'</span><span class="smain"><b>'+fShort(due)+'<i class="yr" style="font-style:normal"> '+due.slice(0,4)+'</i></b><small>'+(s.st==='overdue'?'Overdue':'Due next')+'</small></span>'+
     '<button class="amtbtn mono" data-a="editbm" data-id="'+id+'"'+dis+' aria-label="Change the amount or date for month '+n+'">'+$m(a.amt)+' ✎</button>'+
     '<label class="tick"><input type="checkbox" data-c="tick" data-id="'+id+'" data-n="'+n+'"'+dis+' aria-label="Mark month '+n+' as paid"></label></div>';
   const rows=(open?h.map(done):h.slice(-1).map((x,i)=>done(x,h.length-1))).concat([cur]);
-  return '<div class="sched"><div class="shead"><span>'+(open?'Payments, month by month':(h.length?'Last paid and next due':'Next due'))+'</span></div><div class="'+(open?'srows scrolly':'srows')+'">'+rows.join('')+'</div>'+
-    (h.length>1?'<button class="btn sm" data-a="sched" data-id="'+id+'">'+(open?'Show fewer':'View all '+n+' months')+'</button>':'')+'</div>';
+const nb=h.length;
+  return '<div class="sched dfold'+(open?' open':'')+'"><div class="dfh">'+foldHead('data-a="sched" data-id="'+id+'"',open,'Schedule','<span class="chip good">'+nb+' paid</span>','Next '+fShort(due)+'<span class="sd"> · '+$m(a.amt)+'</span>')+'</div><div class="'+(open?'srows scrolly':'srows')+'">'+rows.join('')+'</div></div>';
 }
 function billCard(a,s){
   const id=esc(a.id),dis=ST.readOnly?' disabled':'',h=a.hist||[],paid=r2(h.reduce((t,x)=>t+x.amt,0)),day=a.dueDay||Number(s.next.slice(8));
@@ -1558,6 +1809,9 @@ function startReal(){
   };
   document.addEventListener('pointerup',end);document.addEventListener('pointercancel',end);
 })();
+let tipT=null;
+function closeTip(){document.querySelectorAll('.tippop.show').forEach(x=>x.classList.remove('show'));document.querySelectorAll('.tipbtn[aria-expanded=true]').forEach(b=>b.setAttribute('aria-expanded','false'));clearTimeout(tipT)}
+document.addEventListener('click',e=>{const tb=e.target.closest&&e.target.closest('.tipbtn');if(tb){const pop=tb.parentElement.querySelector('.tippop'),on=pop&&!pop.classList.contains('show');closeTip();if(on){pop.classList.add('show');tb.setAttribute('aria-expanded','true');tipT=setTimeout(closeTip,12000)}return}if(!(e.target.closest&&e.target.closest('.tippop')))closeTip()},true);
 document.addEventListener('click',ev=>{if(ST.swiped){ST.swiped=false;ev.preventDefault();return}const lk=ev.target.closest&&ev.target.closest('[data-lock]');if(lk){ev.preventDefault();warn(lk.dataset.lock);return}handleClick(ev).catch(e=>{console.error(e);toast('Something went wrong: '+((e&&e.message)||'unknown error'))})});
 async function handleClick(ev){
   const bg=ev.target;if(bg&&bg.id==='mbg'){closeModal();return}
@@ -1598,6 +1852,9 @@ async function handleClick(ev){
     case 'csv':await giveFile('loan-card-payments-'+todayStr()+'.csv',toCsv());break;
     case 'restoreui':openRestore();break;
     case 'rgo':restoreGo();break;
+    case 'fold':{const k=t.dataset.k;ST.fold[k]=t.getAttribute('aria-expanded')!=='true';render();break}
+    case 'accmenu':openAccMenu();break;
+    case 'bkshow':showModal('<h2>Backup code</h2><p class="muted small">Copy this text and keep it somewhere safe, for example in a note or an email to yourself. Use Restore from backup on another device to load it.</p><textarea class="code" id="bkText" readonly>'+esc(backupText())+'</textarea><div class="row"><button class="btn pri" data-a="copybk">Copy</button><button class="btn" data-a="mclose">Close</button></div>');break;
     case 'copybk':{const ta=document.getElementById('bkText');ta.select();let ok=false;try{if(navigator.clipboard){await navigator.clipboard.writeText(ta.value);ok=true}}catch(e){}if(!ok){try{ok=document.execCommand('copy')}catch(e){}}toast(ok?'Copied.':'Select the text and copy it.');break}
     case 'tickyes':{closeModal();markPaid(id,Number(t.dataset.n));break}
     case 'editamt':openAmt(id,Number(t.dataset.n));break;
